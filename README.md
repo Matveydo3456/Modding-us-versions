@@ -1,6 +1,10 @@
 # Modding-us-versions
 All [Modding Us](https://github.com/OvernightAU/ModdingUs) versions since 2024.4.8 are listed here in order:
 
+[2025.8.30](https://github.com/Matveydo3456/Modding-us-versions/releases/tag/2025.8.30w)
+
+[2025.6.23](https://github.com/Matveydo3456/Modding-us-versions/releases/tag/2025.6.23w)
+
 [2025.6.23](https://github.com/Matveydo3456/Modding-us-versions/releases/tag/2025.6.23w)
 
 [2025.6.16](https://github.com/Matveydo3456/Modding-us-versions/releases/tag/2025.6.16w)
