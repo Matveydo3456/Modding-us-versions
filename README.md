@@ -7,7 +7,6 @@ All [Modding Us](https://github.com/OvernightAU/ModdingUs) versions since 2024.4
 - [2025.6.23](https://github.com/Matveydo3456/Modding-us-versions/releases/tag/2025.6.23w)
 - [2025.6.16](https://github.com/Matveydo3456/Modding-us-versions/releases/tag/2025.6.16w)
 - [2025.6.15](https://github.com/Matveydo3456/Modding-us-versions/releases/tag/2025.6.15w)
-- [2025.2.25](https://github.com/Matveydo3456/Modding-us-versions/releases/tag/Windows-version-x64)
 - [2024.10.25](https://github.com/Matveydo3456/Modding-us-versions/releases/tag/Beta-10.25-10.30-11.16-12.18.25-3.8.25a)
 - [2024.10.6](https://github.com/Matveydo3456/Modding-us-versions/releases/tag/2024.10.6a)
 - [2024.9.29](https://github.com/Matveydo3456/Modding-us-versions/releases/tag/2024.9.29a)
